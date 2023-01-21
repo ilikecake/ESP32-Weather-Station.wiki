@@ -5,5 +5,6 @@
   * [[3D Printing|3D-Printing]]
   * [[Wiring|Wiring]]
   * [[Assembly|Assembly]]
+  * Placement
 * Software Installation
 * Usage
