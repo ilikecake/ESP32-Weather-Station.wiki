@@ -1,4 +1,4 @@
-A wiring diagram is shown below.
+A wiring diagram is shown below. The picture for the power plug and antenna are pretty wrong, but you get the idea.
 
 [<img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/Wiring-Schematic.JPG" height="400">](https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/Wiring-Schematic.JPG)
 
