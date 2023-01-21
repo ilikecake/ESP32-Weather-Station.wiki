@@ -7,6 +7,7 @@ This is a list of all the parts needed to make this project. Many of the smaller
 | [50mm Flat Antenna](https://www.digikey.com/en/products/detail/molex/1461530050/5455885)<br> Molex P/N: 1461530050 | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/BOM-QT_PY.JPG" height="100"> |
 | [STEMMA QT Cable, 100mm Length](https://www.adafruit.com/product/4210)<br>Other cables will work, needs to have JST-SH 4-pin connector on one end. | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/BOM-STEMMA_Wire.JPG" height="100"> |
 | [BME280 Breakout](https://www.sparkfun.com/products/13676) | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/BOM-BME280.JPG" height="100"> |
+| [5V, 1A Power Supply](https://www.adafruit.com/product/501)<br>Any power supply that produces 5V at 1A or more will work. | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/BOM-PSU.JPG" height="100"> |
 
 # Fasteners
 I bought these parts from McMaster-Carr. The links below are for packages of more than one, so you only need to buy one of each.
@@ -22,12 +23,13 @@ I bought these parts from McMaster-Carr. The links below are for packages of mor
 
 
 # Optional Parts
+The connectors and contacts below I used to connect the device to the power supply. Feel free to use something else if you prefer.
 | Part | Quantity |
 | --- | --- |
 | [Capacitor, 220uF, 16V](https://www.digikey.com/en/products/detail/rubycon/16ZLH220MEFCT16-3X11/3568112)<br>Size of this part is not critical. I am using 220uF, 16V because I had that lying around. If you use something different, make sure it has more than 5V rating. The physical size should be 10mm diameter or less. | 1 |
 | [Thru Hole Diode](https://www.digikey.com/en/products/detail/diodes-incorporated/SB130-T/1934243)<br>Recommended so that nothing wierd happens when powering the device over USB. You can omit this component if you never plug in both the USB port and the DC power supply. Pretty much any diode that is capable of ~1A of current and >5V reverse voltage will work. | 1 |
-| [Molex SL, 2-pin, Female](https://www.digikey.com/en/products/detail/molex/0050579402/115029)<br>Molex P/N: 0050579402 | 1 |
-| [Molex SL, 2-pin, Male](https://www.digikey.com/en/products/detail/molex/0701070001/210968)<br>Molex P/N: 0701070001 | 1 |
+| [Molex SL Connector, 2-pin, Female](https://www.digikey.com/en/products/detail/molex/0050579402/115029)<br>Molex P/N: 0050579402 | 1 |
+| [Molex SL Connector, 2-pin, Male](https://www.digikey.com/en/products/detail/molex/0701070001/210968)<br>Molex P/N: 0701070001 | 1 |
 | [Molex SL Contacts, Female](https://www.digikey.com/en/products/detail/molex/0016021124/1656203)<br>Molex P/N: 0016021124 | 2 |
 | [Molex SL Contacts, Male](https://www.digikey.com/en/products/detail/molex/0016020115/171959)<br>Molex P/N: 0016020115 | 2 |
 
