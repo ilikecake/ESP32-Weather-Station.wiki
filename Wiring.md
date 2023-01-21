@@ -1,4 +1,4 @@
-A wiring diagram is shown below. The picture for the power plug and antenna are pretty wrong, but you get the idea. Note the orientation of the diode. If you solder it in backwards, it won't work.
+A wiring diagram is shown below. The picture for the power plug and antenna are pretty wrong, but you get the idea. Note the orientation of the diode. If you solder it in backwards, it won't work. Also, the capacitor is polarized, so make sure you solder it in the correct orientation.
 
 [<img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/Wiring-Schematic.JPG" height="400">](https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/Wiring-Schematic.JPG)
 
