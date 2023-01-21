@@ -1,4 +1,3 @@
-## Wiring Overview
 A wiring diagram is shown below.
 
 [<img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/Wiring-Schematic.JPG" height="400">](https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/Wiring-Schematic.JPG)
