@@ -4,6 +4,6 @@
 * Hardware Assembly
   * [[3D Printing|3D-Printing]]
   * [[Wiring|Wiring]]
-  * Assembly
+  * [[Assembly|Assembly]]
 * Software Installation
 * Usage
