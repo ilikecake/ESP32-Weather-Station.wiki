@@ -3,11 +3,11 @@ The case is designed to be 3D printed. It consists of six parts.
 | Part | Quantity | Picture |
 | --- | --- | --- |
 | Base | 1 | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-Base.JPG" height="100"> |
-| Fin | 4 | <img src="[https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-Fin.JPG]" height="100"> |
-| Cap | 1 | <img src="[https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-Cap.JPG]" height="100"> |
-| Sensor Holder | 1 | <img src="[https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-Sensor_holder.JPG]" height="100"> |
-| CPU Holder | 1 | <img src="[https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-CPU_Holder.JPG]" height="100"> |
-| CPU Cover | 1 | <img src="[https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-CPU_cover.JPG]" height="100"> |
+| Fin | 4 | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-Fin.JPG" height="100"> |
+| Cap | 1 | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-Cap.JPG" height="100"> |
+| Sensor Holder | 1 | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-Sensor_holder.JPG" height="100"> |
+| CPU Holder | 1 | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-CPU_Holder.JPG" height="100"> |
+| CPU Cover | 1 | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-CPU_cover.JPG" height="100"> |
 
 
 Files to print are located [here](https://github.com/ilikecake/ESP32-Weather-Station/tree/main/Printed%20Parts), or uploaded to [Thingiverse](https://).
