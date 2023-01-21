@@ -33,7 +33,7 @@ Set the CPU cover onto the top of the CPU box and push down into place. Make sur
 <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/Assy-cpu_cover.JPG" height="300">
 
 ### Step 7. Install the fins and cap.
-Note that you won't want to do this right now, but if you want to do a dry run of the assembly, you can install the fins and cap. Stack the fins onto the base one at a time. Make sure they slot together tightly.
+_Note that you won't want to do this right now_, but if you want to do a dry run of the assembly, you can install the fins and cap. Stack the fins onto the base one at a time. Make sure they slot together tightly.
 
 <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/Assy-fins1.JPG" height="300">
 
