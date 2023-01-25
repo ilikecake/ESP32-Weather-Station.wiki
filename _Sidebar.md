@@ -1,5 +1,5 @@
 # Table of Contents
-* [[Overview|home]]
+* [[Overview|overview]]
 * [[Bill of Materials|Bill-of-Materials]]
 * Building
   * [[3D Printing|3D-Printing]]
