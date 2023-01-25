@@ -6,5 +6,5 @@
   * [[Wiring|Wiring]]
   * [[Set up Software|Software-Setup]]
   * [[Assembly|Assembly]]
-  * Placement
+  * [[Placement|placement]]
 * Usage
