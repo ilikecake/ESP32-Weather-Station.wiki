@@ -11,6 +11,6 @@ Features
 Building this project will require:
 * 3D printer to print the case components.
 * Basic soldering capability for the wiring.
-* A reasonably protected location to install the sensor.
+* A reasonably protected location to install the sensor that has access to 5V DC power.
 
 For information on how to build this project, use the sidebar on the right.
