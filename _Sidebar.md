@@ -7,4 +7,4 @@
   * [[Set up Software|Software-Setup]]
   * [[Assembly|Assembly]]
   * [[Placement|placement]]
-* Usage
+* [[Usage|usage]]
