@@ -3,7 +3,7 @@ Once the device is set up, there is not much interaction that is required. A few
 * Sensor data will be sent to the MQTT broker every ~10 seconds
 * The device sends discovery packets over MQTT when it connects, so it should be automatically recognized by home assistant. You should see three entries under 'Settings->Devices & Services->Entities':
 
-<img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/HA_entities.JPG" height="200">
+<img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/HA_entities.JPG" height="100">
 
 There is an RGB LED on the ESP32 board. The LED will be set to different colors to indicate device status:
 * Red: Device is attempting to connect to wifi
