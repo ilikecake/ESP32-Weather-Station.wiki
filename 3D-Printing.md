@@ -10,7 +10,7 @@ The case is designed to be 3D printed. It consists of six parts.
 | CPU Cover | 1 | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-CPU_cover.JPG" height="100"> |
 
 
-Files to print are located [here](https://github.com/ilikecake/ESP32-Weather-Station/tree/main/Printed%20Parts), or uploaded to [Thingiverse](https://).
+Files to print are located [here](https://github.com/ilikecake/ESP32-Weather-Station/tree/main/Printed%20Parts), or uploaded to [Thingiverse](https://www.thingiverse.com/thing:5813076).
 
 Print settings largely don't matter. I printed these parts in PLA at .2mm layer height. The parts should be oriented properly in the .STL files. However, it is important to note that the base has embedded nuts. The print should not use support, and the print will need to be paused at three points to install the nuts.
 
