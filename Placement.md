@@ -11,7 +11,7 @@ You want to select a location to install it that:
 I chose a spot under the eaves of my garage. I drilled a hole in the eaves and ran a DC power cable through the hole to the inside of the garage. I filled in the extra space around the wires with caulk. Not required, but probably a good idea.
 
 ### Step 2. Install base
-The exact details of how you do this will vary depending on your mounting surface. the base has three holes that are sized for #8 screws. I used screws through these three holes to mount the base onto the wooden soffit of my garage. There is a larger hole that can accommodate the DC power wire, so that the base sits flush with the ceiling.
+The exact details of how you do this will vary depending on your mounting surface. the base has three holes that are sized for #8 screws. I used screws through these three holes to mount the base onto the wooden soffit of my garage. There is a larger hole on the base that can accommodate the DC power wire, so that the base sits flush with the ceiling.
 
 <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/Placement-Base1.JPG" height="200"> <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/Placement-Base2.JPG" height="200">
 
