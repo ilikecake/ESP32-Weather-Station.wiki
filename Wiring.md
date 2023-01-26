@@ -11,3 +11,5 @@ Where there is no connector, I soldered the wires directly to the devices. The f
 Approximate wire lengths are
 * Power Entry: 4.5"
 * Sensor: 4"
+
+Note: in general, you should avoid plugging in both the USB connector and the DC power plug at the same time. You will need to plug in the device over USB to program it, but you should remove the DC power cable when you are doing that. In theory, the diode should make it okay to plug in both power sources, but do this at your own risk.
