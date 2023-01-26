@@ -4,7 +4,7 @@ You will want to complete the software installation after the wiring is complete
 Follow the directions [here](https://learn.adafruit.com/adafruit-qt-py-esp32-s2/circuitpython) to install circuit python onto the QT Py. I used Circuit Python V7.3.3, as the latest stable version at the time of writing. If you use a different version, you may need to update the libraries below.
 
 ### Step 2. 
-Copy/clone the contents of the [software directory](https://github.com/ilikecake/ESP32-Weather-Station/tree/main/Software) to the CIRCUITPY drive.
+Copy/clone the contents of the [software directory](https://github.com/ilikecake/ESP32-Weather-Station/tree/main/Software) to the CIRCUITPY drive. Make sure you get both the two python files and the 'lib' subfolder.
 
 ### Step 3. 
 If you used a different version of Circuit Python, you will need to use new libraries. The latest libraries can be found [here](https://github.com/adafruit/Adafruit_CircuitPython_Bundle). Even if you used the same version of Circuit Python, there might be new versions of the libraries available.
