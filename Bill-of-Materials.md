@@ -1,4 +1,4 @@
-This is a list of all the parts needed to make this project. Many of the smaller parts can be purchased from alternate suppliers. The links provided are one possible source for these parts.
+This is a list of all the parts needed to make this project. Many of the smaller parts can be purchased from alternate suppliers. The links provided are where I bought the parts.
 
 # Hardware
 | Part | Description |
